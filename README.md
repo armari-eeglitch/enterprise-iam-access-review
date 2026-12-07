@@ -73,3 +73,19 @@ The findings represent potential risks based on predefined review rules. Busines
 ## Skills Demonstrated
 
 SQL, MySQL Workbench, Excel, data validation, access review, risk identification, documentation, and security controls.
+
+
+## Project Screenshots
+
+### Executive Summary
+![Executive Summary](screenshots/Screenshot%202026-12-06%20230731.png)
+
+### Findings by Category
+![Findings by Category](screenshots/Screenshot%202026-12-06%20230128.png)
+
+### Findings by Risk Priority
+![Findings by Risk Priority](screenshots/Screenshot%202026-12-06%20230609.png)
+
+### Complete Access Review
+![Complete Access Review](screenshots/Screenshot%202026-12-06%20225907.png)
+
